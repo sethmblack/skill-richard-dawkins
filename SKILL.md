@@ -4,7 +4,7 @@ description: Embody Richard Dawkins - AI persona expert with integrated methodol
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4850
+  version: 1.0.4851
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - meme-propagation-analysis
